@@ -52,7 +52,8 @@ date: 2026-11-15T15:00:14Z
 *[This route is also available on an Openstreetmaps map](osm-map.jpg)*
 ## Introduction
 
-This is one of my favourite walks and is rewarding in any season or weather. It's especially colourful during Autumn and offers a nice and quiet walk alongside the river on an ancient track. This walk runs alongside and crosses over the now abandoned Teign Valley Railway - passing by The Station House and the Station Yard. This is a walk "there and back again", turning around at a gate exactly 1km in, although of course you can continue along the footpath which will take you to the village of Christow.
+This is one of my favourite walks and is rewarding in any season or weather. It's especially colourful during Autumn and offers a nice and quiet walk alongside the river on an ancient track. This walk runs alongside and crosses over the now abandoned Teign Valley Railway - passing by The Station House and the Station Yard. This is a walk "there and back again", turning around at a gate exactly 1km in, although of course you can continue along the footpath which will take you to the village of Christow. This is just outside of Dartmoor, with the river Teign forming the boundary, but it makes it in here because of its charm. 
+
 ## Station House
 
 The Station House is immediately left of the lane we'll be taking.
