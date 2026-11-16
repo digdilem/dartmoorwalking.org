@@ -2,7 +2,7 @@
 title: Clearbrook and Leighbeer
 description: A walk over a popular section of open moor alongside Drake's Leat, then down along part of the old Princetown to Plymouth Railway, including the Leighbeer Tunnel
 categories:
-  - West Dartmoor
+  - South Dartmoor
 distance: "4"
 coords: 50.46658,-4.0888
 grade: Gentle

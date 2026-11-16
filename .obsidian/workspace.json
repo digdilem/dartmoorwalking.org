@@ -24,21 +24,39 @@
             }
           },
           {
-            "id": "8f22aa93226c5624",
+            "id": "bf69d6a68c0b68f6",
             "type": "leaf",
+            "pinned": true,
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/page/about/index.md",
+                "file": "content/post/2026-11-15/index.md",
                 "mode": "source",
                 "source": false
               },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "index"
+            }
+          },
+          {
+            "id": "e4376915bbe74683",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "content/post/2026-11-15/index.md",
+                "mode": "source",
+                "source": true
+              },
+              "pinned": true,
               "icon": "lucide-file",
               "title": "index"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -230,30 +248,34 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "8f22aa93226c5624",
+  "active": "e4376915bbe74683",
   "lastOpenFiles": [
-    "public/index.xml",
-    "public/p/batworthy-and-chagford-common/35_hu_87992d56d3597065.jpg",
-    "public/p/batworthy-and-chagford-common/34_hu_6314eb0f7e6e24d8.jpg",
-    "public/p/batworthy-and-chagford-common/30_hu_f922e1dfdfeee7a5.jpg",
-    "public/p/batworthy-and-chagford-common/25_hu_ffb15b59c873eaa7.jpg",
-    "public/p/batworthy-and-chagford-common/25_hu_5c5f06e43a9cbbab.jpg",
-    "public/p/batworthy-and-chagford-common/24_hu_cff70e7f68265ffa.jpg",
-    "public/p/batworthy-and-chagford-common/19_hu_b99ce1a6aa4b519d.jpg",
-    "public/p/batworthy-and-chagford-common/18_hu_2d729c32b9f7b32.jpg",
-    "public/p/batworthy-and-chagford-common/18_hu_b3e96a29f3691936.jpg",
-    "public/p/batworthy-and-chagford-common/16_hu_df4ea71cbb9e66c5.jpg",
-    "public/map-of-walks/index.html",
-    "public/map-of-walks",
-    "public/categories/west-dartmoor/page/2/index.html",
-    "public/categories/west-dartmoor/page/3/index.html",
+    "public/about/index.html",
+    "public/about",
+    "public/about-us/index.html",
+    "public/about-us",
     "public/categories/west-dartmoor/page/1/index.html",
+    "public/categories/west-dartmoor/page/2/index.html",
     "public/categories/south-dartmoor/page/1/index.html",
+    "public/categories/south-dartmoor/page/2/index.html",
     "public/categories/north-dartmoor/page/1/index.html",
+    "public/categories/east-dartmoor/page/2/index.html",
     "public/categories/mid-dartmoor/page/3/index.html",
-    "public/categories/mid-dartmoor/page/2/index.html",
-    "public/categories/mid-dartmoor/page/1/index.html",
+    "public/categories/west-dartmoor/westdartmoor.jpg",
+    "public/categories/west-dartmoor/westdartmoor_hu_89851f2b8517b969.jpg",
+    "public/categories/west-dartmoor/westdartmoor.2870aec9937ed6bebdfd964c19fac330_hu_c23547f63f060841.jpg",
+    "public/categories/west-dartmoor/westdartmoor.2870aec9937ed6bebdfd964c19fac330.jpg",
+    "public/categories/south-dartmoor/southdartmoor.jpg",
+    "public/categories/south-dartmoor/southdartmoor_hu_11321953f171c419.jpg",
+    "public/categories/south-dartmoor/southdartmoor.ca1db9036cf0662e85848e620213e0d9_hu_4b02be94dc6d54e4.jpg",
+    "public/categories/south-dartmoor/southdartmoor.ca1db9036cf0662e85848e620213e0d9.jpg",
+    "public/categories/north-dartmoor/northdartmoor_hu_ae20b42cc4bed148.jpg",
+    "public/categories/north-dartmoor/northdartmoor.jpg",
+    "content/post/2026-11-15/index.md",
+    "lFollow.md",
+    "content/post/2026-03-30/index.md",
     "content/post/2009-06-24/index.md",
+    "content/page/about/index.md",
     "().md",
     "content/post/2009-03-25/index.md",
     "content/post/2019-12-19/index.md",

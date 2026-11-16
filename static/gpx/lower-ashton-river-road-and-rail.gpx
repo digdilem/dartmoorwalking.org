@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx creator="dartmoorwalking.org" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.1" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" xmlns="http://www.topografix.com/GPX/1/1">
+	<metadata>
+		<name>dartmoorwalking.org</name>
+		<desc>Route file exported from dartmoorwalking.org - please see the corresponding web page for this walk</desc>
+		<author>
+			<name>Simon Avery</name>
+		</author>
+		<time>2026-11-15T15:05:22.399Z</time>
+	</metadata>
+	<wpt lat="50.644903591810824" lon="-3.6369454216930124">
+		<name>P0</name>
+		<type>Waypoint</type>
+	</wpt>
+	<wpt lat="50.645100829185104" lon="-3.6365591218856306">
+		<name>P1</name>
+		<type>Waypoint</type>
+	</wpt>
+	<wpt lat="50.64450911457846" lon="-3.6362908581305002">
+		<name>P2</name>
+		<type>Waypoint</type>
+	</wpt>
+	<wpt lat="50.643339266072" lon="-3.63589382777293">
+		<name>P3</name>
+		<type>Waypoint</type>
+	</wpt>
+	<wpt lat="50.642264612127775" lon="-3.6357972528210736">
+		<name>P4</name>
+		<type>Waypoint</type>
+	</wpt>
+	<wpt lat="50.64200614738642" lon="-3.6357972528210736">
+		<name>P5</name>
+		<type>Waypoint</type>
+	</wpt>
+	<wpt lat="50.64190412143928" lon="-3.636097708226809">
+		<name>P6</name>
+		<type>Waypoint</type>
+	</wpt>
+	<wpt lat="50.64150961902624" lon="-3.636054786025995">
+		<name>P7</name>
+		<type>Waypoint</type>
+	</wpt>
+	<wpt lat="50.641053896599" lon="-3.6362372053794787">
+		<name>P8</name>
+		<type>Waypoint</type>
+	</wpt>
+	<wpt lat="50.64002680447732" lon="-3.6356792167688416">
+		<name>P9</name>
+		<type>Waypoint</type>
+	</wpt>
+	<wpt lat="50.63931939022662" lon="-3.6353573002626898">
+		<name>P10</name>
+		<type>Waypoint</type>
+	</wpt>
+	<wpt lat="50.638571152027794" lon="-3.634852964403055">
+		<name>P11</name>
+		<type>Waypoint</type>
+	</wpt>
+	<wpt lat="50.63808819195538" lon="-3.635131958708393">
+		<name>P12</name>
+		<type>Waypoint</type>
+	</wpt>
+	<wpt lat="50.63739435330597" lon="-3.635325108612065">
+		<name>P13</name>
+		<type>Waypoint</type>
+	</wpt>
+	<wpt lat="50.63687736882954" lon="-3.6356255640178">
+		<name>P14</name>
+		<type>Waypoint</type>
+	</wpt>
+	<wpt lat="50.636686899431076" lon="-3.635475336314922">
+		<name>P15</name>
+		<type>Waypoint</type>
+	</wpt>
+	<rte>
+		<name>dartmoorwalking.orged route</name>
+		<src>Manual entry</src>
+		<number>1</number>
+		<rtept lat="50.644903591810824" lon="-3.6369454216930124">
+			<name>P0</name>
+			<type>Waypoint</type>
+		</rtept>
+		<rtept lat="50.645100829185104" lon="-3.6365591218856306">
+			<name>P1</name>
+			<type>Waypoint</type>
+		</rtept>
+		<rtept lat="50.64450911457846" lon="-3.6362908581305002">
+			<name>P2</name>
+			<type>Waypoint</type>
+		</rtept>
+		<rtept lat="50.643339266072" lon="-3.63589382777293">
+			<name>P3</name>
+			<type>Waypoint</type>
+		</rtept>
+		<rtept lat="50.642264612127775" lon="-3.6357972528210736">
+			<name>P4</name>
+			<type>Waypoint</type>
+		</rtept>
+		<rtept lat="50.64200614738642" lon="-3.6357972528210736">
+			<name>P5</name>
+			<type>Waypoint</type>
+		</rtept>
+		<rtept lat="50.64190412143928" lon="-3.636097708226809">
+			<name>P6</name>
+			<type>Waypoint</type>
+		</rtept>
+		<rtept lat="50.64150961902624" lon="-3.636054786025995">
+			<name>P7</name>
+			<type>Waypoint</type>
+		</rtept>
+		<rtept lat="50.641053896599" lon="-3.6362372053794787">
+			<name>P8</name>
+			<type>Waypoint</type>
+		</rtept>
+		<rtept lat="50.64002680447732" lon="-3.6356792167688416">
+			<name>P9</name>
+			<type>Waypoint</type>
+		</rtept>
+		<rtept lat="50.63931939022662" lon="-3.6353573002626898">
+			<name>P10</name>
+			<type>Waypoint</type>
+		</rtept>
+		<rtept lat="50.638571152027794" lon="-3.634852964403055">
+			<name>P11</name>
+			<type>Waypoint</type>
+		</rtept>
+		<rtept lat="50.63808819195538" lon="-3.635131958708393">
+			<name>P12</name>
+			<type>Waypoint</type>
+		</rtept>
+		<rtept lat="50.63739435330597" lon="-3.635325108612065">
+			<name>P13</name>
+			<type>Waypoint</type>
+		</rtept>
+		<rtept lat="50.63687736882954" lon="-3.6356255640178">
+			<name>P14</name>
+			<type>Waypoint</type>
+		</rtept>
+		<rtept lat="50.636686899431076" lon="-3.635475336314922">
+			<name>P15</name>
+			<type>Waypoint</type>
+		</rtept>
+	</rte>
+</gpx>

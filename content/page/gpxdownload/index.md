@@ -1,6 +1,6 @@
 ---
 title: GPX Route Downloads
-description: 
+description:
 date: '2024-12-20'
 lastmod: '2024-12-20'
 comments: false
@@ -10,8 +10,8 @@ tags:
   - routes
   - maps
 menu:
-    main: 
-        weight: 300
+    main:
+        weight: 650
         params:
             icon: download
 hidetags: true
