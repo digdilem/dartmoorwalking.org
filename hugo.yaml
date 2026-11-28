@@ -39,8 +39,9 @@ services:
 #    googleAnalytics:
 #        id: G-VZ0JKWSVQK
 
+# 5 is too low.20261128
 pagination:
-    pagerSize: 5
+    pagerSize: 10
 
 permalinks:
     post: /p/:slug/
