@@ -30,7 +30,7 @@ languages:
             sidebar:
                 subtitle: Walks and information to help you enjoy Dartmoor
 
-services:
+# services:
     # Change it to your Disqus shortname before using
     # disqus:
     #     shortname: "hugo-theme-stack"

@@ -1,6 +1,6 @@
 ---
-title: Map of Walks 
-description: 
+title: The Walks
+description:
 date: '2024-12-01'
 aliases:
   - maps
@@ -10,12 +10,12 @@ readingTime: false
 tags:
   - map
   - maps
-keywords: 
+keywords:
   - map
   - dartmoor map
   - map of dartmoor walks
 menu:
-    main: 
+    main:
         weight: 200
         params:
             icon: map

@@ -54,9 +54,23 @@
               "icon": "lucide-file",
               "title": "index"
             }
+          },
+          {
+            "id": "da7f0916a883323b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "content/post/2026-02-07/index.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "index"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -90,7 +104,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "clampi",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -248,30 +262,29 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e4376915bbe74683",
+  "active": "146bd162d5abc8b4",
   "lastOpenFiles": [
-    "public/categories/south-dartmoor/page/1/index.html",
-    "public/categories/west-dartmoor/page/1/index.html",
-    "public/categories/mid-dartmoor/page/1/index.html",
-    "public/categories/mid-dartmoor/page/2/index.html",
-    "public/categories/north-dartmoor/page/1/index.html",
-    "public/categories/east-dartmoor/page/1/index.html",
-    "public/categories/east-dartmoor/page/2/index.html",
-    "public/categories/south-dartmoor/page/1",
-    "public/categories/west-dartmoor/page/1",
-    "public/categories/mid-dartmoor/page/1",
-    "public/categories/mid-dartmoor/page/2",
+    "content/post/2026-11-15/index.md",
+    "public/maps/index.html",
+    "public/maps",
+    "public/map/index.html",
+    "public/map",
+    "public/map-of-walks/index.html",
+    "public/map-of-walks",
+    "public/links/github-logo.png",
+    "public/links/index.html",
+    "public/links/digdilem.jpg",
+    "public/links/dartmoorticks.jpg",
+    "public/links/dartmoorletterboxing.jpg",
+    "public/links/dartmoorcam.jpg",
+    "public/links/dartcom.jpg",
+    "public/links/cornishpasties.jpg",
+    "public/links",
+    "public/helpful-tips/index.html",
+    "public/helpful-tips",
     "public/categories/south-dartmoor/southdartmoor_hu_11321953f171c419.jpg",
     "public/categories/south-dartmoor/southdartmoor.ca1db9036cf0662e85848e620213e0d9_hu_4b02be94dc6d54e4.jpg",
     "public/categories/south-dartmoor/southdartmoor.jpg",
-    "public/categories/south-dartmoor/southdartmoor.ca1db9036cf0662e85848e620213e0d9.jpg",
-    "public/categories/west-dartmoor/westdartmoor_hu_89851f2b8517b969.jpg",
-    "public/categories/west-dartmoor/westdartmoor.jpg",
-    "public/categories/west-dartmoor/westdartmoor.2870aec9937ed6bebdfd964c19fac330_hu_c23547f63f060841.jpg",
-    "public/categories/west-dartmoor/westdartmoor.2870aec9937ed6bebdfd964c19fac330.jpg",
-    "public/categories/mid-dartmoor/middartmoor_hu_70f70ee40858d66c.jpg",
-    "public/categories/mid-dartmoor/middartmoor.jpg",
-    "content/post/2026-11-15/index.md",
     "lFollow.md",
     "content/post/2026-03-30/index.md",
     "content/post/2009-06-24/index.md",

@@ -120,6 +120,7 @@ The name "Clampitt" was first recorded in 1219 in relation to a sale of land, wh
 
 * [Heritage Gateway - Clampitts Farmstead](https://www.heritagegateway.org.uk/Gateway/Results_Single.aspx?uid=MDV77370&resourceID=104)
 * [Clampett Family Center](http://www.clampett.org/story/name.html)
+* [Shane Edgar's excellent 2012 article about Clampitts Farm](https://tvhistorycentre.org/docs/clampitt_farm.pdf)
 
 {{% routing %}}
 *Follow the track past the buildings. You may hear, see and smell pigs to the left - they always make me smile*
