@@ -5,8 +5,7 @@ layout: "archives"
 slug: "walks"
 menu:
     main:
-        weight: 100        
-        params: 
+        weight: 100
+        params:
             icon: walk
 ---
- 

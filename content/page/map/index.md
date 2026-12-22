@@ -1,5 +1,5 @@
 ---
-title: The Walks
+title: The Map
 description:
 date: '2024-12-01'
 aliases:
