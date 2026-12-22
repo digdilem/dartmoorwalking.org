@@ -158,15 +158,27 @@ catch {
     exit 1 # Exit script on critical error
 }
 
+# --- Step 3: Autolinks - add links to pages based on strings  ---
+Write-Host "`nAdding automatic links to generated pages..." -ForegroundColor Green
+try {
+    & (Join-Path $hugoProjectRoot "autolinker.ps1") `
+        -OutputDirectory (Join-Path $hugoProjectRoot "public") `
+        -MappingFile (Join-Path $hugoProjectRoot "autolinks.txt")
+    Write-Host "Automatic links added successfully." -ForegroundColor Green
+}
+catch {
+    Write-Error "Autolinking failed: $($_.Exception.Message)"
+    exit 1
+}
 
+# --- Step 4: Commit and push changes to Git repositories ---
 
 git add .
 git commit -am "Updating to reflect development"
 git push -f origin master
 git push gitea master
 
-npx wrangler pages deploy c:\code\dartmoorwalking\public --project-name=dartmoorwalking  --commit-dirty=true 
 
-
-
+# ---- Step 5: deploy to cloudflare pages ----
+npx wrangler pages deploy c:\code\dartmoorwalking\public --project-name=dartmoorwalking  --commit-dirty=true
 Write-Host "`nDeployment script finished." -ForegroundColor Cyan

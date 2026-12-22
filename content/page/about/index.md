@@ -35,7 +35,7 @@ Sadly, Keith became unable to continue maintaining his site due to ill health an
 
 ## People
 
-### Keith Ryan
+### Keith Ryan {#keithryan}
 
 *Creator of [DartmoorCam](https://dartmoorcam.co.uk)*
 
@@ -45,11 +45,15 @@ Keith would later lead his own walks over the moor, following the format of the 
 
 Keith passed away at St Luke's Hospice in May, 2023.
 
-### Simon Avery
+### Simon Avery {#simonavery}
 
 *Creator and maintainer of this website and co-author or author of the walks therein*
 
 Simon lives on Dartmoor and has worked on and with many people associated with it since the 1980s. As countless others do, he loves Dartmoor, its nature and rich history. Simon worked for two years in the late 1980s as part of Dartmoor National Park Authority's Works Department out of Station Yard, Bovey Tracey. In 2018, he also served on the Community Stakeholder's group for the Moor than Meets the Eye project, using National Lottery money to improve Dartmoor. Additionally, he spent over twenty years working for the Mare & Foal Sanctuary, working with Dartmoor Hill Ponies, Habitats, Organisations and Owners.
+
+### Liz Miall {#lizmiall}
+
+Liz Miall founded and led the Moor Strollers Walking Group and researched and led many of the walks on this site. Liz has kindly given her permission for them to be used here.
 
 ##  Website Roadmap
 

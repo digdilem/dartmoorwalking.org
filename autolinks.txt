@@ -1,0 +1,7 @@
+# This mapping file converts strings found in the generated html to links AFTER hugo generation, BEFORE deployment
+# Text to match | destination URL
+Keith Ryan | /about/#keithryan
+Simon Avery | /about/#simonavery
+Liz Miall | /about/#lizmiall
+DartmoorCam | https://dartmoorcam.co.uk/
+Digdilem | https://digdilem.org/
