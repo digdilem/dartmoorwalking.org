@@ -15,10 +15,11 @@ keywords:
   - dartmoor map
   - map of dartmoor walks
 menu:
-    main:
-        weight: 200
-        params:
-            icon: map
+  main:
+    identifier: map
+    weight: 200
+    params:
+      icon: map
 hidetags: true
 ---
 

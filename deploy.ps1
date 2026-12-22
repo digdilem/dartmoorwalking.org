@@ -148,9 +148,8 @@ catch {
 Write-Host "`nBuilding Hugo website..." -ForegroundColor Green
 try {
     # Execute Hugo build command.
-    # The '--cleanDestinationDir' flag removes existing files before building.
-    # The '--minify' flag minifies HTML, CSS, JS, etc.
-    hugo build --cleanDestinationDir --minify
+    # Keep generated HTML readable while clearing stale output files.
+    hugo build --cleanDestinationDir
     Write-Host "Hugo build completed successfully." -ForegroundColor Green
 }
 catch {
@@ -172,7 +171,6 @@ catch {
 }
 
 # --- Step 4: Commit and push changes to Git repositories ---
-
 git add .
 git commit -am "Updating to reflect development"
 git push -f origin master

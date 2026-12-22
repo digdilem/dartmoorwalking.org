@@ -28,6 +28,7 @@
     {{ $showFooter := or $showDate $showReadingTime }}
     {{ if $showFooter }}
     <footer class="article-time">
+    <div class="article-byline">
  	{{ if .Params.distance }}
 	  A {{ lower .Params.grade }} {{ .Params.distance }} mile walk by {{ .Params.author }} on {{ .Params.walkdate | time.Format (or .Site.Params.dateFormat.published "Jan 02, 2006") -}} <br>
 	{{ end }}
@@ -40,6 +41,7 @@
         <br>
         Added and edited by Simon Avery on {{ .Date | time.Format (or .Site.Params.dateFormat.published "Jan 02, 2006") }}
     {{ end }}
+	</div>
 
         {{ if and (.Params.showthedate) (.Site.Params.ShowDatesOnPosts) }}
         <div>

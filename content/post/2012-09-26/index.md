@@ -37,7 +37,7 @@ keywords:
   - england
 comments: true
 draft: false
-author: Liz Myall
+author: Liz Miall
 recorder: Keith Ryan
 license: 'Simon Avery'
 walkdate: '2012-09-26'

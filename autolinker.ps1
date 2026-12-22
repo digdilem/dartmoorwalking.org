@@ -136,7 +136,7 @@ function Add-AutoLinksToHtml {
 
     $output = [System.Text.StringBuilder]::new($Html.Length)
     $tagStack = [System.Collections.Generic.List[string]]::new()
-    $articleContentDepth = 0
+    $mainArticleDepth = 0
     $position = 0
     $excludedTextTags = @("a", "code", "pre", "script", "style", "textarea", "noscript", "svg")
     $voidTags = @("area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr")
@@ -157,7 +157,7 @@ function Add-AutoLinksToHtml {
         $tagStart = $Html.IndexOf('<', $position)
         if ($tagStart -lt 0) {
             $text = $Html.Substring($position)
-            if ($articleContentDepth -gt 0 -and -not ($excludedTextTags | Where-Object { $tagStack.Contains($_) })) {
+            if ($mainArticleDepth -gt 0 -and -not ($excludedTextTags | Where-Object { $tagStack.Contains($_) })) {
                 [void]$output.Append((Add-AutoLinksToText -Text $text -Rules $Rules -UsedRules $usedRules -LinksAdded $LinksAdded))
             }
             else {
@@ -168,7 +168,7 @@ function Add-AutoLinksToHtml {
 
         if ($tagStart -gt $position) {
             $text = $Html.Substring($position, $tagStart - $position)
-            if ($articleContentDepth -gt 0 -and -not ($excludedTextTags | Where-Object { $tagStack.Contains($_) })) {
+            if ($mainArticleDepth -gt 0 -and -not ($excludedTextTags | Where-Object { $tagStack.Contains($_) })) {
                 [void]$output.Append((Add-AutoLinksToText -Text $text -Rules $Rules -UsedRules $usedRules -LinksAdded $LinksAdded))
             }
             else {
@@ -200,8 +200,8 @@ function Add-AutoLinksToHtml {
 
         if ($tag -match '^</\s*([a-zA-Z][\w:-]*)') {
             $tagName = $matches[1].ToLowerInvariant()
-            if ($tagName -eq "section" -and $articleContentDepth -gt 0) {
-                $articleContentDepth--
+            if ($tagName -eq "article" -and $mainArticleDepth -gt 0) {
+                $mainArticleDepth--
             }
             for ($stackIndex = $tagStack.Count - 1; $stackIndex -ge 0; $stackIndex--) {
                 if ($tagStack[$stackIndex] -eq $tagName) {
@@ -224,12 +224,12 @@ function Add-AutoLinksToHtml {
                 if (-not $classValue) { $classValue = $classMatch.Groups[3].Value }
             }
 
-            $isArticleContent = $tagName -eq "section" -and ($classValue -split '\s+') -contains "article-content"
-            if ($isArticleContent) {
-                $articleContentDepth++
+            $isMainArticle = $tagName -eq "article" -and ($classValue -split '\s+') -contains "main-article"
+            if ($isMainArticle) {
+                $mainArticleDepth++
             }
-            elseif ($tagName -eq "section" -and $articleContentDepth -gt 0) {
-                $articleContentDepth++
+            elseif ($tagName -eq "article" -and $mainArticleDepth -gt 0) {
+                $mainArticleDepth++
             }
 
             if ($tag -notmatch '/\s*>$' -and $tagName -notin $voidTags) {

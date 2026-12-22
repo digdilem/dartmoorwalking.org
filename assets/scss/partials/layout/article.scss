@@ -26,6 +26,11 @@
             .article-details {
                 padding: var(--card-padding);
                 padding-bottom: 0;
+
+                    .article-time > .article-byline {
+                        display: block;
+                        flex: 0 0 100%;
+                    }
             }
         }
 
