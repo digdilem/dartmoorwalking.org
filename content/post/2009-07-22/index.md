@@ -202,7 +202,7 @@ Once smelted and the impurities floated off, the near-pure tin was poured into a
 
 ![Securely locked portal](29.jpg)
 
-![The pipe inside](30.jpg)
+![The pipe inside, showing an air ](30.jpg)
 
 *When you are ready, join the larger access road to the East and follow it 400m upwards to the Parking.
 
