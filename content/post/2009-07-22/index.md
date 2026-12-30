@@ -202,6 +202,8 @@ Once smelted and the impurities floated off, the near-pure tin was poured into a
 
 ![Securely locked portal](29.jpg)
 
+(December 2026 - not so secure - see video of a trip through the tunnel - [Youtube video inside Gobbett Tunnel](https://www.youtube.com/watch?v=3aVL6HbwlrM) )
+
 ![The pipe inside, showing what is possibly an air release valve](30.jpg)
 
 *When you are ready, join the larger access road to the East and follow it 400m upwards to the Parking.
