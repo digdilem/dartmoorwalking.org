@@ -189,11 +189,14 @@ Once smelted and the impurities floated off, the near-pure tin was poured into a
 * [Wikipedia - Tin](https://en.wikipedia.org/wiki/Tin)
 * [Wikipedia - Dartmoor Tin Mining](https://en.wikipedia.org/wiki/Dartmoor_tin_mining)
 
-## Tunnel
+## Gobbett Tunnel
 
 * Above the main Gobbett Mine workings was the main adit which followed the mineral seam.
-* When the Swincombe Intake was built in the 1920s, the builders needed to run a pipe from there to the Venford Reservoir some 6 kilometers away. They opted to reuse and extend this adit to run that pipe through.
+* When the Swincombe Intake was built in the 1920s, the builders needed to run a pipe from there to the Venford Reservoir some 6 kilometers away. It's unclear whether there were existing workings here, but it seems unlikely as the tunnel has no side branches.
 * The tunnel continues through the hill in a straight line for 540 meters, emerging in a field 150m North West of The Forest Inn.
+* Inside the tunnel there is the visible pipe, and the strange bulb on top is probably an automatic air release valve as this is a high point in the run. There's also a normal kitchen tap which does still work and was possibly used to drain the pipe for work, or to check for water?
+* The mine goes through some loose ground and there is a long history of shoring up unstable areas with several types of concrete, iron and wood bracing used.
+* In 2026, the weldmesh securing the southern gate was cut open by persons unknown, and as of December was still open. Whilst gaining access is obviously dangerous, a video of a trip through the tunnel was taken by some local explorers (Maffers N Shaz) and posted on Youtube and makes for very interesting viewing. [Youtube video inside Gobbett Tunnel](https://www.youtube.com/watch?v=3aVL6HbwlrM)
 
 ![Approach to the Tunnel portal above the road](28.jpg)
 
